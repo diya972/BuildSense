@@ -1,0 +1,19 @@
+# Python
+venv/
+venv_old/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+*.log
+
+# React
+node_modules/
+dist/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/

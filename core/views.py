@@ -9,3 +9,12 @@ def broker_dashboard(request):
 
 def buyer_enquiries(request):
     return render(request, 'Broker/enquiries.html')
+
+from django.http import JsonResponse
+
+def api_home(request):
+    return JsonResponse({
+        "message": "Welcome to BuildSense API!",
+        "status": "success",
+        "project": "BuildSense"
+    })
