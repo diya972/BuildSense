@@ -5,3 +5,25 @@ __pycache__/
 db.sqlite3
 .env
 .vscode/
+# Frontend dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Python environment
+venv_old/
+
+# Python cache
+*.log
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Python virtual environments
+venv/
+venv_old/
+
+# Python cache
+__pycache__/
+*.py[cod]

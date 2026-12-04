@@ -1,19 +1,9 @@
-# Python
 venv/
 venv_old/
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Django
-*.log
-
-# React
-node_modules/
-dist/
-
-# Environment variables
+frontend/node_modules/
+frontend/dist/
+db.sqlite3
 .env
-
-# VS Code
 .vscode/
