@@ -1,0 +1,60 @@
+# BuildSense - Git Ignore Configuration
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Django database
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Django uploaded media
+/backend/media/
+/backend/staticfiles/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# React dependencies
+node_modules/
+
+# Frontend build
+dist/
+build/
+.vite/
+
+# Logs
+*.log
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Unused root-level Django configuration
+/config/
+/manage.py
