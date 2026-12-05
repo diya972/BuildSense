@@ -1,0 +1,309 @@
+
+.broker-site-visits-page {
+  min-height: 100vh;
+  background: #F7F5EF;
+  color: #26352F;
+  font-family: Arial, sans-serif;
+}
+
+.broker-visits-header {
+  background: #183D32;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.broker-visits-header h2 {
+  margin: 0;
+  font-size: 27px;
+}
+
+.broker-visits-header h2 span {
+  color: #D6B66D;
+}
+
+.broker-visits-header div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.broker-visits-back {
+  color: white;
+  text-decoration: none;
+  border: 1px solid #D6B66D;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+.broker-visits-back:hover {
+  background: #D6B66D;
+  color: #183D32;
+}
+
+.broker-visits-container {
+  max-width: 1050px;
+  margin: 45px auto;
+  padding: 0 20px 40px;
+}
+
+.broker-visits-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.broker-visits-heading span {
+  color: #A17C37;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.broker-visits-heading h1 {
+  color: #183D32;
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.broker-visits-heading p {
+  color: #777;
+}
+
+.broker-visits-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.broker-visits-summary div {
+  background: white;
+  padding: 22px 15px;
+  border-radius: 10px;
+  text-align: center;
+  border-bottom: 3px solid #B58B42;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.broker-visits-summary h3 {
+  color: #183D32;
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.broker-visits-summary p {
+  color: #777;
+  margin: 0;
+}
+
+.broker-visits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.broker-visit-card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  border-left: 5px solid #B58B42;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.broker-visit-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  border-bottom: 1px solid #EEEAE0;
+  padding-bottom: 18px;
+}
+
+.broker-visit-title h2 {
+  color: #183D32;
+  margin: 0 0 10px;
+  font-size: 23px;
+}
+
+.broker-visit-title p {
+  color: #777;
+  margin: 0;
+}
+
+.broker-visit-status {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: capitalize;
+  white-space: nowrap;
+  background: #FFF1D5;
+  color: #91651D;
+}
+
+.broker-visit-status.confirmed {
+  background: #E0F2E5;
+  color: #28733E;
+}
+
+.broker-visit-status.rejected,
+.broker-visit-status.cancelled {
+  background: #FCE5E5;
+  color: #B83232;
+}
+
+.broker-visit-status.completed {
+  background: #E5EAF7;
+  color: #38548A;
+}
+
+.broker-visit-details {
+  padding: 18px 0;
+}
+
+.broker-visit-details p {
+  color: #666;
+  margin: 12px 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.broker-visit-details strong {
+  color: #183D32;
+}
+
+.existing-visit-response {
+  background: #F7F5EF;
+  padding: 18px;
+  border-radius: 8px;
+  border-left: 4px solid #B58B42;
+  margin-bottom: 20px;
+}
+
+.existing-visit-response strong {
+  color: #183D32;
+}
+
+.existing-visit-response p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.broker-visit-actions {
+  background: #F7F5EF;
+  padding: 22px;
+  border-radius: 9px;
+  margin-top: 15px;
+}
+
+.broker-visit-actions label {
+  display: block;
+  color: #183D32;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.broker-visit-actions textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #DDD9CE;
+  border-radius: 6px;
+  background: white;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+}
+
+.broker-visit-actions textarea:focus {
+  border-color: #B58B42;
+}
+
+.broker-visit-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.broker-visit-buttons button,
+.complete-visit-btn {
+  padding: 12px 20px;
+  background: #183D32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.broker-visit-buttons button:hover,
+.complete-visit-btn:hover {
+  background: #B58B42;
+  color: #183D32;
+}
+
+.broker-visit-buttons .reject-visit-btn {
+  background: #A83C3C;
+  color: white;
+}
+
+.broker-visit-buttons .reject-visit-btn:hover {
+  background: #842B2B;
+}
+
+.broker-visit-buttons button:disabled,
+.complete-visit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.complete-visit-btn {
+  margin-top: 10px;
+}
+
+.no-broker-visits {
+  background: white;
+  text-align: center;
+  padding: 45px 20px;
+  border-radius: 10px;
+}
+
+.no-broker-visits h2 {
+  color: #183D32;
+}
+
+.no-broker-visits p,
+.broker-visits-error {
+  color: #777;
+}
+
+@media (max-width: 700px) {
+  .broker-visits-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .broker-visits-header {
+    padding: 18px 5%;
+  }
+
+  .broker-visits-header div {
+    gap: 10px;
+  }
+
+  .broker-visit-title {
+    flex-direction: column;
+  }
+
+  .broker-visit-card {
+    padding: 20px;
+  }
+
+  .broker-visits-heading h1 {
+    font-size: 27px;
+  }
+}

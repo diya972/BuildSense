@@ -1,10 +1,233 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>BuildSense</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildSense | Build Smarter. Invest Better.</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f0e6;
+            color: #26352d;
+        }
+
+        header {
+            background: #263b32;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #e5bd72;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #e5bd72;
+        }
+
+        .hero {
+            min-height: 520px;
+            padding: 100px 10%;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(110deg, #e9dfcc, #f5f0e6);
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.2;
+            color: #263b32;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #ad8544;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #5c665e;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #263b32;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-right: 12px;
+        }
+
+        .btn.secondary {
+            background: #b38b4d;
+        }
+
+        .section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #263b32;
+        }
+
+        .section p {
+            color: #687169;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+            border: 1px solid #e3dac9;
+        }
+
+        .card h3 {
+            font-size: 23px;
+            margin-bottom: 15px;
+            color: #263b32;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #263b32;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 7px;
+                display: inline-block;
+            }
+
+            .hero {
+                padding: 65px 7%;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Welcome to BuildSense!</h1>
-    <h2>Build Smarter. Invest Better.</h2>
+
+    <header>
+        <div class="logo">BuildSense.</div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="/admin/">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Build Smarter.<br><span>Invest Better.</span></h1>
+
+            <p>
+                Discover properties, connect with trusted professionals
+                and turn your dream home into reality with BuildSense.
+            </p>
+
+            <a href="#services" class="btn">Explore Services</a>
+            <a href="/admin/" class="btn secondary">Get Started</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <h2>Welcome to BuildSense</h2>
+        <p>
+            One platform connecting property buyers, sellers,
+            brokers and construction professionals.
+        </p>
+    </section>
+
+    <section class="section" id="services">
+        <h2>What Would You Like To Do?</h2>
+        <p>Choose how you want to get started.</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Buy a House</h3>
+                <p>
+                    Explore properties, compare options
+                    and connect with property professionals.
+                </p>
+                <br>
+                <a href="/admin/" class="btn">Explore Properties</a>
+            </div>
+
+            <div class="card">
+                <h3>Build a House</h3>
+                <p>
+                    Plan your dream home with architects
+                    and trusted construction companies.
+                </p>
+                <br>
+                <a href="/admin/" class="btn secondary">Start Building</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 BuildSense. Build Smarter. Invest Better.</p>
+    </footer>
+
 </body>
 </html>
