@@ -1,16 +1,18 @@
-
 from django.shortcuts import render
+from django.http import JsonResponse
+
 
 def home(request):
     return render(request, 'home.html')
 
+
 def broker_dashboard(request):
     return render(request, 'Broker/dashboard.html')
+
 
 def buyer_enquiries(request):
     return render(request, 'Broker/enquiries.html')
 
-from django.http import JsonResponse
 
 def api_home(request):
     return JsonResponse({
@@ -18,3 +20,7 @@ def api_home(request):
         "status": "success",
         "project": "BuildSense"
     })
+
+
+def architect_dashboard(request):
+    return render(request, 'Architect/dashboard.html')

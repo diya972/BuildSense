@@ -8,4 +8,5 @@ urlpatterns = [
     path('broker/', views.broker_dashboard, name='broker_dashboard'),
     path('broker/enquiries/', views.buyer_enquiries, name='buyer_enquiries'),
     path('api/', views.api_home, name='api_home'),
+    path('architect/', views.architect_dashboard, name='architect_dashboard'),
 ]
